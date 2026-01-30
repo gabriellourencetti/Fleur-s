@@ -1,0 +1,411 @@
+:root {
+    --rosa-principal: #ff7a8a;
+    --cinza-claro: #f8f8f8;
+    --texto-suave: #555;
+    --transicao: all 0.3s ease;
+}
+
+@font-face {
+  font-family: fonte_legal;
+  src: url(../fonts/CormorantGaramond-Regular.ttf);
+}
+
+body {
+    
+    font-family: fonte_legal;
+    background-color: #fff;
+    color: var(--texto-suave);
+    overflow-x: hidden;
+}
+
+
+/* HEADER PADRÃO */
+.navbar {
+  font-family: fonte_legal;
+  position: sticky;
+  top: 0;
+  background-color: white !important;
+  padding-block: 1.1rem;
+  transition: 0.3s ease-in-out;
+  z-index: 999;
+  width: 100%;
+  border-bottom: #e85977 1px solid;
+}
+
+.navbar-nav .nav-link.show {
+    color: white;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0; /* opcional: remove o recuo padrão */
+  margin: 0;  /* opcional */
+}
+
+
+@media (max-width: 992px) {
+   .borda-celular{
+  padding: 0.8rem;
+  height: 100%;
+  align-self: center;
+  text-align: center;
+  width: fit-content;
+}
+
+  
+ }
+
+.btn-outline-dark{
+  border: none;
+  
+}
+.texto-meio{
+  height: fit-content;
+  color: black;
+   align-items: center;
+   text-decoration: none;
+   transition: 0.3s ease;
+}
+.texto-meio:hover{
+  color: #f8f8f8;
+}
+.btn-border{
+  border: 1px solid #dee2e6;
+}
+.i-grande{
+  font-size: 1.1rem;
+}
+
+.btn{
+  padding: auto;
+  height: 100%;
+  align-self: center;
+  text-align: center;
+  width: fit-content;
+}
+
+.scale{
+    transition: 0.3s ease;
+}
+.scale:hover{
+    transform: scale(1.1);
+}
+
+.subidinha{
+    transition: 0.3s ease;
+    
+}
+
+.subidinha:hover{
+    transform: translateY(-4px);
+    
+}
+
+.subidinha-drop{
+    transition: 0.3s ease;
+    
+    
+}
+
+.subidinha-drop:hover{
+    transform: translateY(-4px);
+    
+    
+}
+
+
+.navbar.scrolled {
+  box-shadow: 0 7px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-size: 200%;
+  letter-spacing: 1px;
+  color: black !important;
+}
+
+/* Padronizar tamanho da pesquisa */
+
+
+/* Remover qualquer interferência */
+.navbar * {
+  box-shadow: none !important;
+}
+
+
+.cor-de-fundo-cinza {
+    background-color: var(--cinza-claro);
+
+}
+
+.cor-de-fundo-branco {
+    background-color: white;
+
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #e75480;
+}
+
+.titulinho {
+    font-family: fonte_legal;
+    width: fit-content;
+    font-size: 3.0rem;
+}
+
+/* Padronizar tamanho da pesquisa */
+.search-input {
+    width: auto;
+    height: auto;
+    font-size: 115% !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+/* Botão do zap */
+
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #20ba5a;
+}
+
+.whatsapp-float i {
+    margin-top: 12px;
+}
+
+
+
+/* carrossel */
+
+body {
+    background: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+    color: #e75480;
+    font-weight: 600;
+}
+
+/* Container geral */
+.product-carousel {
+    position: relative;
+}
+
+/* Área deslizável com os cards */
+.carousel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.carousel-items {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.carousel-items::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel-items::-webkit-scrollbar-thumb {
+    background-color: #e75480;
+    border-radius: 5px;
+}
+
+/* Botões laterais */
+.carousel-btn {
+    background: #fff;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0 10px;
+    color: #e75480;
+    font-weight: bold;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.carousel-btn:hover {
+    color: #c73c6a;
+}
+
+.prev {
+    margin-right: 5px;
+}
+
+.next {
+    margin-left: 5px;
+}
+
+/* Cada "item" do carrossel se comporta como flex para o card ocupar toda altura */
+.item {
+    min-width: 230px;
+    display: flex;
+}
+
+
+/* Card ocupa toda a altura, conteúdo distribuído verticalmente */
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 0px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+/* Imagem proporcional e com altura fixa */
+.card img {
+    height: 230px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+/* Hover sem sumir borda inferior */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e75480;
+}
+
+/* Corpo do card organizado */
+.card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+/* Títulos com altura fixa para padronização */
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    min-height: 42px;
+    /* 2 linhas */
+}
+
+/* Preços sempre alinhados no rodapé do card */
+.precos {
+    margin-top: auto;
+}
+
+.preco-antigo {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.preco-atual {
+    color: #d11;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.discount {
+    background: #e75480;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+
+.big {
+    border-radius: 0;
+    border: 1px solid #0000001c;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.big:hover {
+    border-color: #e75480;
+    transform: translateY(-4px);
+}
+
+big img {
+    object-fit: cover;
+}
+
+.subidinha{
+    transition: 0.3s ease;
+}
+
+.subidinha:hover{
+    transform: translateY(-4px);
+}
+
+.scale{
+    transition: 0.3s ease;
+}
+.scale:hover{
+    transform: scale(1.1);
+}
+
+.btn-rosa {
+    background-color: #ff6787;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-rosa:hover {
+    background-color: #ff4c70;
+    /* rosa mais escuro ao passar o mouse */
+}
+
+
+.texto-deslize {
+    font-size: 14px;
+    color: #e75480;
+    opacity: 0.8;
+    display: none;
+}
+
+.card-combo {
+    height: 100%;
+}
+
+footer {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    color: #777;
+    font-size: 1.0rem;
+    border-top: 1px solid #eee;
+
+    ul {
+        font-size: 1.1rem;
+        font-family: fonte_legal;
+        
+    }
+
+}

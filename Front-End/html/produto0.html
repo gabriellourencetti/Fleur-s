@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fLEUR's - Produto</title>
+  <script src="https://kit.fontawesome.com/fefb6d759c.js" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/produtos.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<!-- Botão flutuante do WhatsApp -->
+<a href="https://wa.me/5511964901224" class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+  <i class='bx bxl-whatsapp'></i>
+</a>
+
+<body>
+
+  
+    <section class="sticky-top">
+
+             <nav class="navbar navbar-expand-lg fixed-top">
+
+            <div class="container-fluid gap-3 d-flex align-content-center ms-1 ms-md-2 ms-xl-5 me-1 me-md-2 me-xl-5">
+
+                <a class="navbar-brand scale ms-1 ms-md-2 ms-xl-5 " href="./index.html">fLEUR'S</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end gap-5" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav gap-3 gap-md-3 gap-xl-5 mb-2 mb-lg-0">
+
+                         <li class="nav-item dropdown ">
+                            <a class="nav-link p-2 dropdown-toggle subidinha-drop btn btn-outline-dark texto-meio rounded-0" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                              Produtos
+                            </a>
+                            <ul class="dropdown-menu rounded-0 ">
+                              <li><a class="dropdown-item"  href="./pagProdutos.html">Flores</a></li>
+                              <li><a class="dropdown-item" href="./pagProdutos.html">Kits</a></li>
+                              <li><hr class="dropdown-divider"></li>
+                              <li><a class="dropdown-item" href="./pagProdutos.html">Todos os Produtos</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="">
+                           
+                     
+                            <form class="d-flex" role="search">
+                        <input class="form-control me-2 rounded-0" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-border btn-outline-dark rounded-0" type="submit"> 
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                        </li>
+
+                          <li class="nav-item me-5 d-flex gap-2 align-content-center justify-content-start">
+                            <a href="#" class="d-flex borda-celular texto-meio align-content-center gap-2 subidinha btn-outline-dark btn icon-btn rounded-0">
+                               <i class='bx align-content-center bx-shopping-bag i-grande'></i>
+                            </a>
+                           
+                            <a href="/html/login.html" class="d-flex borda-celular texto-meio align-content-center gap-3 subidinha btn-outline-dark btn icon-btn rounded-0">
+                               <i class='bx align-content-center bx-user i-grande'></i>
+                            </a>
+                        </li>
+                    </ul>    
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <main class="container my-4">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Produto</a></li>
+        
+        <li class="breadcrumb-item active" aria-current="page" id="breadcrumb-id"></li>
+      </ol>
+    </nav>
+
+    <div class="row g-4">
+      <!-- IMAGEM PRINCIPAL -->
+      <div class="col-12 col-md-5 text-center">
+        <img id="imagemPrincipal" class="img-fluid rounded shadow-sm mb-3 w-100">
+        <div class="d-flex justify-content-center thumbs gap-2" id="thumbs-container"></div>
+      </div>
+
+      <!-- DESCRIÇÃO -->
+      <div class="col-12 col-md-4">
+        <h3 class="product-title mb-3" id="nome"></h3>
+        <p id="product-description"></p>
+
+        <p class="fw-bold mt-4 mb-2 text-danger"><i class="fa-solid fa-circle-info me-2"></i>CONTÉM:</p>
+        <ul id="product-contents"></ul>
+      </div>
+
+      <!-- COMPRA -->
+      <div class="col-12 col-md-3">
+        <div class="buy-box">
+          <p class="price-old mb-1" id="price-old"></p>
+          <p class="price mb-1" id="price"></p>
+          <p class="text-muted small mb-1">À vista no pix com <span class="fw-bold text-success" id="discount"></span>
+          </p>
+          <p class="text-muted small" id="installments"></p>
+
+          <p class="text-success fw-semibold mt-3 mb-3" id="stock-status"></p>
+
+          
+          <button class="btn btn-buy w-100 mb-2"><i class="fa-solid fa-bag-shopping me-2"></i>Comprar agora</button>
+          <button class="btn btn-cart w-100"><i class="fa-regular fa-heart me-2"></i>Adicionar à sacola</button>
+        
+        
+        </div>
+
+        <div class="frete-box">
+          <p class="fw-semibold mb-2"><i class="fa-solid fa-truck me-2 text-danger"></i>Consulte seu frete</p>
+          <div class="input-group mb-2">
+            <input type="text" id="cepInput" class="form-control" placeholder="Digite seu CEP">
+            <button class="btn btn-outline-danger" id="calcFreteBtn">OK</button>
+          </div>
+
+          <select id="tipoFrete" class="form-select mb-2">
+            <option value="normal">Normal (Acima de 24 horas)</option>
+            <option value="expresso">Expresso (De 4 a 8 horas.)</option>
+          </select>
+
+          <p id="freteResultado" class="mt-2 fw-bold"></p>
+
+          <a href="https://buscacepinter.correios.com.br/app/endereco/index.php"
+            class="d-block mt-2 small text-danger text-decoration-none">Não lembro meu CEP</a>
+        </div>
+
+        <script>
+          const calcFreteBtn = document.getElementById('calcFreteBtn');
+          const freteResultado = document.getElementById('freteResultado');
+
+          calcFreteBtn.addEventListener('click', () => {
+            const cep = document.getElementById('cepInput').value.trim();
+            const tipo = document.getElementById('tipoFrete').value;
+
+            // valida CEP (formato 12345-678 ou 12345678)
+            if (!cep.match(/^\d{5}-?\d{3}$/)) {
+              freteResultado.innerText = 'Digite um CEP válido (ex: 12345-678)';
+              freteResultado.style.color = '#ff6787';
+              return;
+            }
+
+            let valor = 0;
+            let prazo = '';
+
+            if (tipo === 'normal') {
+              valor = 10; // frete normal
+              prazo = 'Acima de 24 horas';
+            } else if (tipo === 'expresso') {
+              valor = 20; // frete expresso
+              prazo = 'De 4 a 8 horas.';
+            }
+
+            freteResultado.innerText = `Frete ${tipo} para ${cep}: R$${valor.toFixed(2)}, prazo: ${prazo}`;
+            freteResultado.style.color = '#ff6787';
+          });
+        </script>
+
+
+      </div>
+  </main>
+
+    <div class="container mt-5">
+        <footer class="py-5">
+            <div class="row justify-content-between">
+                <div class="col-6 col-md-2 mb-3">
+                    <h5>FLEUR'S</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="./index.html" class="nav-link p-0 text-body-secondary"
+                                style="color: rgb(129, 129, 129) !important;">Home</a></li>
+                        <li class="nav-item mb-2"><a href="./pagProdutos.html" class="nav-link p-0 text-body-secondary"
+                                style="color: rgb(129, 129, 129) !important;">Produtos</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary"
+                                style="color: rgb(129, 129, 129) !important;">Serviços</a></li>
+                        <li class="nav-item mb-2"><a href="./login.html" class="nav-link p-0 text-body-secondary"
+                                style="color: rgb(129, 129, 129) !important;">Login</a></li>
+                        <li class="nav-item mb-2"><a href="https://wa.me/5511964901224"
+                                class="nav-link p-0 text-body-secondary"
+                                style="color: rgb(129, 129, 129) !important;">Ajuda</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 offset-md-1 mb-3">
+                    <form>
+                        <h5>Se inscreva no nosso newsletter</h5>
+                        <p>Fique por dentro de todas as nossas novidades !</p>
+                        <div class="d-flex flex-column flex-sm-row w-100 gap-2"> <label for="newsletter1"
+                                class="visually-hidden">Endereço de e-mail</label> <input id="newsletter1" type="email"
+                                class="form-control" placeholder="Endereço de e-mail"> <button
+                                class="btn btn-primary border-1" type="button"
+                                style="background-color: #ff6787; width: auto; border-color: rgb(185, 185, 185)">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+                <p>© 2025 Fleur’s | Delicadeza em cada detalhe</p>
+                <ul class="list-unstyled d-flex">
+                    <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram"><svg class="bi"
+                                width="24" height="24">
+                                <use xlink:href="#instagram"></use>
+                            </svg></a></li>
+                    <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Facebook"><svg class="bi"
+                                width="24" height="24" aria-hidden="true">
+                                <use xlink:href="#facebook"></use>
+                            </svg></a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+   <script>
+
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 0) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+
+  <script>
+  async function loadProduct() {
+    // Pega o ID do produto na URL (ex: ?id=3)
+    const params = new URLSearchParams(window.location.search);
+    const productId = params.get("id");
+
+    if (!productId) {
+      document.body.innerHTML = "<h2 style='text-align:center;margin-top:30vh;'>Produto não encontrado.</h2>";
+      return;
+    }
+
+    try {
+      const res = await fetch(`http://localhost:3000/produtos/${productId}`);
+      if (!res.ok) throw new Error("Produto não encontrado");
+
+      const produto = await res.json();
+
+      // Preenche os elementos da página
+      document.getElementById("breadcrumb-id").innerText = produto.id;
+      document.getElementById("imagemPrincipal").src = produto.imagemPrincipal;
+      document.getElementById("nome").innerText = produto.nome;
+      document.getElementById("product-description").innerText = produto.descricao;
+
+      // Lista de conteúdo
+      const contentsList = document.getElementById("product-contents");
+      contentsList.innerHTML = "";
+      produto.conteudo.forEach(item => {
+        const li = document.createElement("li");
+        li.innerText = item;
+        contentsList.appendChild(li);
+      });
+
+      // Preço e desconto
+      document.getElementById("price-old").innerText = `R$${produto.preco.toFixed(2).replace('.', ',')}`;
+      const descontoPercent = parseFloat(produto.desconto.replace('%', ''));
+      const precoDesconto = produto.preco - produto.preco * (descontoPercent / 100);
+      document.getElementById("price").innerText = `R$${precoDesconto.toFixed(2).replace('.', ',')}`;
+      document.getElementById("discount").innerText = produto.desconto;
+
+      // Parcelamento
+      const parcelas = 2;
+      const valorParcela = produto.preco / parcelas;
+      document.getElementById("installments").innerText = `Ou em até ${parcelas}x de R$${valorParcela.toFixed(2).replace('.', ',')} sem juros.`;
+
+      // Estoque
+      document.getElementById("stock-status").innerText = produto.estoque;
+
+      // Miniaturas
+      const thumbsContainer = document.getElementById("thumbs-container");
+      thumbsContainer.innerHTML = "";
+      produto.imagens.forEach(img => {
+        const thumb = document.createElement("img");
+        thumb.src = img;
+        thumb.className = "thumbnail img-thumbnail";
+        thumb.onclick = () => changeMainImage(thumb);
+        thumbsContainer.appendChild(thumb);
+      });
+
+    } catch (error) {
+      document.body.innerHTML = `<h2 style='text-align:center;margin-top:30vh;'>Erro ao carregar produto.</h2>`;
+      console.error(error);
+    }
+  }
+
+  function changeMainImage(thumbnail) {
+    document.getElementById("imagemPrincipal").src = thumbnail.src;
+    const allThumbs = document.querySelectorAll(".thumbnail");
+    allThumbs.forEach(t => t.classList.remove("active-thumbnail"));
+    thumbnail.classList.add("active-thumbnail");
+  }
+
+  window.addEventListener("DOMContentLoaded", loadProduct);
+</script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

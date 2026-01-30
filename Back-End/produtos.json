@@ -1,0 +1,259 @@
+[
+  {
+    "id": 0,
+    "destaque": true,
+    "nome": "Buquê de Gérberas e Lírios",
+    "descricao": "Mini buquê de flores rosas, delicado e cheio de charme, perfeito para presentear em ocasiões especiais ou demonstrar carinho de forma simples e elegante.",
+    "conteudo": [
+      "1 gerbera rosa",
+      "2 astromélias claras",
+      "2 lírios rosa",
+      "1 boca-de-leão branca"
+    ],
+    "preco": 200,
+    "desconto": "20%",
+    "imagemPrincipal": "/imagens/Buques/Mistas/floresMistas.webp",
+    "imagens": [
+      "/imagens/Buques/Mistas/floresMistas.webp",
+      "/imagens/Buques/Mistas/mistasAngulo1.png",
+      "/imagens/Buques/Mistas/mistasAngulo2.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+
+  {
+    "id": 1,
+    "destaque": false,
+    "nome": "Buquê de Rosas, Lírios e folhagem",
+    "descricao": "Buquê de flores rosas, delicado e cheio de charme, perfeito para presentear em ocasiões especiais ou demonstrar carinho de forma simples e elegante.",
+    "conteudo": [
+      "3 Rodas",
+      "3 Lírios brancos",
+      "Folhagem"
+    ],
+    "preco": 100,
+    "desconto": "20%",
+    "imagemPrincipal": "/imagens/Buques/Lirios/buqueLirios.webp",
+    "imagens": [
+      "/imagens/Buques/Lirios/buqueLirios.webp",
+      "/imagens/Buques/Lirios/liriosAngulo1.png",
+      "/imagens/Buques/Lirios/liriosAngulo2.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+
+  {
+    "id": 2,
+    "destaque": false,
+    "nome": "Kit Chocolate com Flores + Ursinho de pelúcia",
+    "descricao": "Celebre o amor e o carinho com este presente clássico e encantador, perfeito para Dia dos Namorados, aniversários ou para surpreender quem você ama sem data especial.",
+    "conteudo": [
+      "1 Buquê de rosas vermelhas",
+      "1 Ferrero Rocher (100g)",
+      "1 Ursinho de pelúcia"
+    ],
+    "preco": 420,
+    "desconto": "25%",
+    "imagemPrincipal": "/imagens/kits/carinho/kit-carinho.jpg",
+    "imagens": [
+      "/imagens/kits/carinho/kit-carinho.jpg",
+      "/imagens/kits/carinho/floresKit.png",
+      "/imagens/kits/carinho/usokit.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+
+  {
+    "id": 3,
+    "destaque": true,
+    "nome": "Buquê de Girassóis",
+    "descricao": "O buquê é composto por três girassóis, cujas pétalas douradas exalam calor e alegria, como pequenos sóis envoltos para presentear.",
+    "conteudo": [
+      "3 Girassóis",
+      "Folhagem"
+    ],
+    "preco": 90,
+    "desconto": "15%",
+    "imagemPrincipal": "/imagens/Buques/Girassol/buqueGirassol.webp",
+    "imagens": [
+      "/imagens/Buques/Girassol/buqueGirassol.webp",
+      "/imagens/Buques/Girassol/girassolAngulo1.png",
+      "/imagens/Buques/Girassol/girassolAngulo2.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+
+  {
+    "id": 4,
+    "destaque": true,
+    "nome": "Mega Buquê de Tulipas vermelhas",
+    "descricao": "Um buquê sofisticado e apaixonante, composto por vibrantes tulipas vermelhas cuidadosamente dispostas em camadas, envoltas em um elegante papel grafite e finalizadas com um laço de cetim vinho.",
+    "conteudo": [
+      "45 Tulipas Vermelhas",
+      "Folhagem"
+    ],
+    "preco": 290,
+    "desconto": "40%",
+    "imagemPrincipal": "/imagens/Buques/Tulipas/bqTulipa.png",
+    "imagens": [
+      "/imagens/Buques/Tulipas/bqTulipa.png",
+      "/imagens/Buques/Tulipas/tulipasAn1.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+
+   {
+    "id": 5,
+    "destaque": false,
+    "nome": "Híper combo com Urso, Chocolate e Flores",
+    "descricao": "Um Combo para presentear alguem que você ama.",
+    "conteudo": [
+      "1 Ursão de pelúcia (1,2m)",
+      "1 Buquê com 70 Tulipas Rosas ",
+      "Caixa de Chocolate Cacau Show (500g)"
+    ],
+    "preco": 1200,
+    "desconto": "25%",
+    "imagemPrincipal": "/imagens/kits/Manso/kit-manso.png",
+    "imagens": [
+      "/imagens/kits/Manso/kit-manso.png",
+      "/imagens/kits/Manso/ursao.png",
+      "/imagens/kits/Manso/hiperBq.png",
+      "/imagens/kits/Manso/cacauShow500g.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+  {
+    "id": 6,
+    "destaque": false,
+    "nome": "Rosa Colombiana",
+    "descricao": "Clássico e apaixonante, este buquê de rosas vermelhas transmite amor e elegância, ideal para celebrar momentos românticos ou demonstrar sentimentos intensos com sofisticação.",
+    "conteudo": [
+      "9 Rosas vermelhas",
+      "Folhagens verdes",
+      "Flores brancas do campo",
+      "Embalagem vermelha com laço de cetim"
+    ],
+    "preco": 249.90,
+    "desconto": "5%",
+    "imagemPrincipal": "/imagens/buques/Rosas/RosasColombianas.webp",
+    "imagens": [
+      "/imagens/buques/Rosas/RosasColombianas.webp",
+      "/imagens/buques/Rosas/rsAn1.png",
+      "/imagens/buques/Rosas/rsAn2.png"
+    ],
+    "estoque": "Sob Encomenda!"
+  },
+  {
+  "id": 7,
+  "destaque": true,
+  "nome": "Buquê de Lisianthus e Eucalipto",
+  "descricao": "Delicado e sofisticado, este buquê de lisianthus brancos transmite leveza e pureza. Ideal para presentear em momentos especiais, como aniversários, nascimentos ou celebrações sutis e elegantes.",
+  "conteudo": [
+    "7 Lisianthus brancos",
+    "Ramos de eucalipto",
+    "Flores miúdas brancas",
+    "Embalagem em tom pastel com laço de cetim"
+  ],
+  "preco": 210.00,
+  "desconto": "10%",
+  "imagemPrincipal": "/imagens/buques/Lisianthus/LisianthusEucalipto.png",
+  "imagens": [
+    "/imagens/buques/Lisianthus/LisianthusEucalipto.png",
+    "/imagens/buques/Lisianthus/lsAn1.png",
+    "/imagens/buques/Lisianthus/lsAn2.png"
+  ],
+  "estoque": "Disponível"
+},
+{
+  "id": 8,
+  "destaque": true,
+  "nome": "Buquê Colorido de Alstroemérias e Gérberas",
+  "descricao": "Cheio de energia e alegria, este buquê reúne alstroemérias e gérberas de tons vibrantes. Ideal para celebrar momentos felizes, transmitir boas vibrações e iluminar qualquer ambiente.",
+  "conteudo": [
+    "6 Gérberas coloridas (rosa, amarela e laranja)",
+    "7 Alstroemérias variadas",
+    "Ramos de folhagens verdes",
+    "Embalagem colorida em degradê com laço de cetim amarelo"
+  ],
+  "preco": 180.00,
+  "desconto": "15%",
+  "imagemPrincipal": "/imagens/buques/Coloridos/GerberaAlstroemeria.png",
+  "imagens": [
+    "/imagens/buques/Coloridos/GerberaAlstroemeria.png",
+    "/imagens/buques/Coloridos/clrAn1.png",
+    "/imagens/buques/Coloridos/clrAn2.png"
+  ],
+  "estoque": "Disponível"
+},
+{
+  "id": 9,
+  "destaque": true,
+  "nome": "Buquê Tropical de Lírios e Antúrios",
+  "descricao": "Um arranjo ousado e vibrante que mistura a elegância dos lírios com o toque exótico dos antúrios vermelhos. Perfeito para quem busca um presente marcante e cheio de personalidade.",
+  "conteudo": [
+    "3 Lírios laranja",
+    "4 Antúrios vermelhos",
+    "Ramos de helicônia mini",
+    "Folhagens tropicais e costela-de-adão",
+    "Embalagem de palha natural com fita dourada"
+  ],
+  "preco": 250.00,
+  "desconto": "40%",
+  "imagemPrincipal": "/imagens/buques/Tropicais/LirioAnturio.png",
+  "imagens": [
+    "/imagens/buques/Tropicais/LirioAnturio.png",
+    "/imagens/buques/Tropicais/trpAn1.png",
+    "/imagens/buques/Tropicais/trpAn2.png"
+  ],
+  "estoque": "Disponível"
+},
+{
+  "id": 10,
+  "destaque": true,
+  "nome": "Kit Encanto: Rosas Brancas, Flores Roxas, Urso e Chocolates Finos",
+  "descricao": "Um kit elegante e sereno que combina a pureza das Rosas Brancas com a profundidade das flores roxas (ex: Alstroemérias ou Astromélias), um Urso de Pelúcia macio e a qualidade dos Chocolates da Companhia do Cacau.",
+  "conteudo": [
+    "5 Rosas Brancas",
+    "6 Alstroemérias Roxas e Lilás",
+    "Ramos de folhagens verdes",
+    "1 Urso de Pelúcia pequeno/médio (cor bege ou cinza)",
+    "1 Caixa de Chocolates Finos",
+    "Embalagem do buquê e cesta/caixa decorada"
+  ],
+  "preco": 545.00,
+  "desconto": "50%",
+  "imagemPrincipal": "/imagens/kits/Fofinho/kit-Fofinho.png",
+  "imagens": [
+    "/imagens/kits/Fofinho/kit-Fofinho.png",
+    "/imagens/kits/Fofinho/ursoFofinho.png",
+    "/imagens/kits/Fofinho/florFofinho.png",
+    "/imagens/kits/Fofinho/chocolateFofinho.png"
+  ],
+  "estoque": "Disponível"
+},
+{
+  "id": 11,
+  "destaque": false,
+  "nome": "Kit Boas Festas: Chocotone, Mini Buquê e Gatinho",
+  "descricao": "Um presente aconchegante e festivo. Inclui um delicioso Chocotone, um Mini Buquê com flores vibrantes e um adorável Gatinho de Pelúcia, ideal para celebrar as festas de fim de ano ou presentear com carinho.",
+  "conteudo": [
+    "1 Chocotone (500g)",
+    "1 Mini Buquê com 6 Flores Mistas",
+    "1 Geraldo de Pelúcia pequeno",
+    "Cesta/Caixa de Presente decorada com laço festivo"
+  ],
+  "preco": 200.00,
+  "desconto": "25%",
+  "imagemPrincipal": "/imagens/kits/Gatinho/kit-Gatinho.png",
+  "imagens": [
+    "/imagens/kits/Gatinho/kit-Gatinho.png",
+    "/imagens/kits/Gatinho/florGatinho.png",
+    "/imagens/kits/Gatinho/oGato.png",
+    "/imagens/kits/Gatinho/chocotone.png"
+  ],
+  "estoque": "Disponível"
+}
+
+
+]

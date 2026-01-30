@@ -1,0 +1,279 @@
+ @font-face {
+   font-family: fonte_legal;
+   src: url(../fonts/CormorantGaramond-Regular.ttf);
+ }
+
+ a {
+   font-family: fonte_legal;
+ }
+
+
+ body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: var(--texto-suave);
+  overflow-x: hidden;
+ }
+
+ 
+/* HEADER PADRÃO */
+.navbar {
+  font-family: fonte_legal;
+  position: sticky;
+  top: 0;
+  background-color: white !important;
+  padding-block: 1.1rem;
+  transition: 0.3s ease-in-out;
+  z-index: 999;
+  width: 100%;
+    border-bottom: #e85977 1px solid;
+}
+
+.navbar-nav .nav-link.show {
+    color: white;
+}
+
+@media (max-width: 992px) {
+   .borda-celular{
+  padding: 0.8rem;
+  height: 100%;
+  align-self: center;
+  text-align: center;
+  width: fit-content;
+}
+
+  
+ }
+
+.btn-outline-dark{
+  border: none;
+  
+}
+.texto-meio{
+  height: fit-content;
+  color: black;
+   align-items: center;
+   text-decoration: none;
+   transition: 0.3s ease;
+}
+.texto-meio:hover{
+  color: #f8f8f8;
+}
+.btn-border{
+  border: 1px solid #dee2e6;
+}
+.i-grande{
+  font-size: 1.1rem;
+}
+
+.btn{
+  padding: auto;
+  height: 100%;
+  align-self: center;
+  text-align: center;
+  width: fit-content;
+}
+
+.scale{
+    transition: 0.3s ease;
+}
+.scale:hover{
+    transform: scale(1.1);
+}
+
+.subidinha{
+    transition: 0.3s ease;
+}
+
+.subidinha:hover{
+    transform: translateY(-4px);
+}
+
+.subidinha-drop{
+  transition: 0.3s ease;
+}
+
+.subidinha-drop:hover{
+    transform: translateY(-4px);
+}
+
+
+.navbar.scrolled {
+  box-shadow: 0 7px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-family: fonte_legal;;
+  font-size: 200%;
+  font-weight: 100 !important; 
+  letter-spacing: 1px;
+  color: black !important;
+}
+
+/* Padronizar tamanho da pesquisa */
+
+
+/* Remover qualquer interferência */
+.navbar * {
+  box-shadow: none !important;
+}
+ 
+/* Botão do zap */
+
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 35px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+ /*  */
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  background-color: #20ba5a;
+}
+
+.whatsapp-float i {
+  margin-top: 12px;
+}
+/* Fonte certa */
+@font-face {
+  font-family: fonte_legal;
+  src: url(../fonts/CormorantGaramond-Regular.ttf);
+}
+
+
+
+ .breadcrumb a {
+   color: #777;
+   text-decoration: none;
+ }
+
+ .breadcrumb .active {
+   color: #e85977;
+ }
+
+ .product-title {
+   color: #e85977;
+   font-weight: 600;
+ }
+
+ .price-old {
+   text-decoration: line-through;
+   color: #999;
+   font-size: 0.9rem;
+ }
+
+ .price {
+   font-size: 2rem;
+   color: #e85977;
+   font-weight: 700;
+ }
+
+ .buy-box {
+   border: 1px solid #eee;
+   border-radius: 10px;
+   padding: 20px;
+   background-color: #fff;
+ }
+
+ .btn-buy {
+   background-color: #333;
+   color: #fff;
+ }
+
+ .btn-buy:hover {
+   background-color: #e85977;
+   color: #ffffff;
+ }
+
+ .btn-cart {
+   background-color: #f8f8f8;
+   border: 1px solid #ccc;
+ }
+
+ .btn-cart:hover{
+  background-color:#f8f8f8;
+  color: red;
+     border: 1px solid #e85977;
+}
+
+ .frete-box {
+   border: 1px solid #eee;
+   border-radius: 10px;
+   padding: 15px;
+   margin-top: 15px;
+ }
+
+ .thumbs img {
+   width: 70px;
+   height: 70px;
+   object-fit: cover;
+   border: 1px solid #ddd;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: 0.3s;
+ }
+
+ .thumbs img:hover {
+   border-color: #e85977;
+ }
+
+ @media (max-width: 768px) {
+   .product-title {
+     text-align: center;
+   }
+
+   .buy-box {
+     margin-top: 20px;
+   }
+ }
+
+
+
+ .thumbs img {
+   width: 80px;
+   
+   height: 80px;
+   
+   object-fit: cover;
+
+   cursor: pointer;
+   
+   border: 2px solid transparent;
+   
+   transition: border-color 0.2s ease;
+  
+ }
+
+ .thumbs img:hover {
+   border-color: #ccc;
+  
+ }
+
+
+ .thumbs img.active-thumbnail {
+   border-color: #ff6787;
+  
+ }
+
+
+ footer {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #777;
+  font-size: 1.0rem;
+  border-top: 1px solid #eee;
+  ul{
+    font-size: 1.1rem;
+    font-family: fonte_legal;
+  }
+}
